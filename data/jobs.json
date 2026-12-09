@@ -1,5 +1,38 @@
 [
   {
+    "id": "jtbd-junioruxuidesigner",
+    "title": "Junior UX/UI Designer",
+    "company": "Dellent",
+    "location": "Lisboa (Portugal)",
+    "url": "https://dellentconsulting.com/en/projects/3396342215/job",
+    "source": "✨ Jobstobedone",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "$15"
+  },
+  {
+    "id": "jtbd-productdesigner",
+    "title": "Product designer",
+    "company": "Magma Math",
+    "location": "Stockholm (Sweden)",
+    "url": "https://career.magma.se/jobs/8338699-product-designer",
+    "source": "✨ Jobstobedone",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "$16"
+  },
+  {
+    "id": "jtbd-uxresearcheri",
+    "title": "UX Researcher I",
+    "company": "Elsevier",
+    "location": "Amsterdam (Netherlands)",
+    "url": "https://relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs/job/UX-Researcher-I_R120821-2",
+    "source": "✨ Jobstobedone",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "$17"
+  },
+  {
     "id": "jtbd-junioruxuidesignerainativeprocess",
     "title": "Junior UX/UI Designer (AI-Native Process)",
     "company": "Flying Bisons",
@@ -8,7 +41,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$15"
+    "description": "$18"
   },
   {
     "id": "jtbd-uxuidesignerapprentice",
@@ -19,7 +52,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$16"
+    "description": "$19"
   },
   {
     "id": "jtbd-interndesignuiuxmwd",
@@ -30,7 +63,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$17"
+    "description": "$1a"
   },
   {
     "id": "jtbd-productdesigninternship",
@@ -41,7 +74,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$18"
+    "description": "$1b"
   },
   {
     "id": "jtbd-earlycareerproductdesignermobileappconsu",
@@ -52,7 +85,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$19"
+    "description": "$1c"
   },
   {
     "id": "jtbd-juniorproductmanagerinternship",
@@ -63,7 +96,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1a"
+    "description": "$1d"
   },
   {
     "id": "jtbd-experienceteamassociateproductdesigninte",
@@ -74,7 +107,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1b"
+    "description": "$1e"
   },
   {
     "id": "jtbd-uxintern",
@@ -85,7 +118,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1c"
+    "description": "$1f"
   },
   {
     "id": "jtbd-servicedesignintern",
@@ -96,7 +129,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1d"
+    "description": "$20"
   },
   {
     "id": "jtbd-uidesignerintern",
@@ -107,7 +140,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1e"
+    "description": "$21"
   },
   {
     "id": "jtbd-stageuxdesign",
@@ -118,7 +151,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$1f"
+    "description": "$22"
   },
   {
     "id": "jtbd-designengineereu",
@@ -129,7 +162,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$20"
+    "description": "$23"
   },
   {
     "id": "jtbd-productdesigneruxuin",
@@ -140,7 +173,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$21"
+    "description": "$24"
   },
   {
     "id": "jtbd-productdesigneruxhci",
@@ -151,7 +184,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$23"
+    "description": "$26"
   },
   {
     "id": "jtbd-productdesignerdesignsystems",
@@ -162,7 +195,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$24"
+    "description": "$27"
   },
   {
     "id": "jtbd-junioruxstrategist",
@@ -173,7 +206,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$25"
+    "description": "$28"
   },
   {
     "id": "jtbd-uxresearcher",
@@ -184,7 +217,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$26"
+    "description": "$29"
   },
   {
     "id": "jtbd-junioruxuidesigners",
@@ -195,7 +228,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$27"
+    "description": "$2a"
   },
   {
     "id": "jtbd-productdesignergraduatedevelopmentprogra",
@@ -206,7 +239,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$28"
+    "description": "$2b"
   },
   {
     "id": "jtbd-uiuxdesignerproductdesigner",
@@ -217,7 +250,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$29"
+    "description": "$2c"
   },
   {
     "id": "jtbd-uidesigner",
@@ -228,7 +261,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$2a"
+    "description": "$2d"
   },
   {
     "id": "jtbd-uxdesigner",
@@ -239,7 +272,7 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$2b"
+    "description": "$2e"
   },
   {
     "id": "jtbd-productdesigninternshipprogram",
@@ -250,14 +283,14 @@
     "source": "✨ Jobstobedone",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "$2c"
+    "description": "$2f"
   },
   {
     "id": "djs-cheffedeprojetu-0",
-    "title": "Chef.fe de projet UX Junior - Alternance (H/F)",
+    "title": "Chef.fe de projet UX Junior - CDD (H/F)",
     "company": "vente-unique.com",
     "location": "Paris, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-ux-junior-alternance-h-f-at-vente-unique-com-4459286871?position=6\\u0026pageNum=26\\u0026refId=ZEjR6Uu3ClR2AfXlqMvkHw%3D%3D\\u0026trackingId=kNA%2BIeCFb3qFGu3ZH7OOug%3D%3D",
+    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-ux-junior-cdd-h-f-at-vente-unique-com-4463963738?position=6\\u0026pageNum=41\\u0026refId=Hil8sKTcdNMht95ks%2Fsegg%3D%3D\\u0026trackingId=OC96Mk%2FJBTS4fNIVFcwR3A%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
@@ -265,10 +298,10 @@
   },
   {
     "id": "djs-cheffedeprojetu-1",
-    "title": "Chef.fe de projet UX Junior - CDD (H/F)",
+    "title": "Chef.fe de projet UX Junior - Alternance (H/F)",
     "company": "vente-unique.com",
     "location": "Paris, Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-ux-junior-cdd-h-f-at-vente-unique-com-4463963738?position=6\\u0026pageNum=41\\u0026refId=Hil8sKTcdNMht95ks%2Fsegg%3D%3D\\u0026trackingId=OC96Mk%2FJBTS4fNIVFcwR3A%3D%3D",
+    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-ux-junior-alternance-h-f-at-vente-unique-com-4459286871?position=6\\u0026pageNum=26\\u0026refId=ZEjR6Uu3ClR2AfXlqMvkHw%3D%3D\\u0026trackingId=kNA%2BIeCFb3qFGu3ZH7OOug%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
@@ -290,7 +323,7 @@
     "title": "Diseñador UI/UX Junior",
     "company": "Atlantic Quantum Innovations",
     "location": "Barranquilla, Atlántico, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/dise%C3%B1ador-ui-ux-junior-at-atlantic-quantum-innovations-4438635084?position=9\\u0026pageNum=11\\u0026refId=gBPkuQJbtElXsdyqSXAjPg%3D%3D\\u0026trackingId=d8o4WnNalM0cJJTnRBA6EA%3D%3D",
+    "url": "https://co.linkedin.com/jobs/view/dise%C3%B1ador-ui-ux-junior-at-atlantic-quantum-innovations-4340742809?position=5\\u0026pageNum=14\\u0026refId=oKexrrYOIq3NNH0jLOCvHg%3D%3D\\u0026trackingId=LcHebt84e7hw0f4KwlnDJw%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
@@ -301,7 +334,7 @@
     "title": "Diseñador UI/UX Junior",
     "company": "Atlantic Quantum Innovations",
     "location": "Barranquilla, Atlántico, Colombia",
-    "url": "https://co.linkedin.com/jobs/view/dise%C3%B1ador-ui-ux-junior-at-atlantic-quantum-innovations-4340742809?position=5\\u0026pageNum=14\\u0026refId=oKexrrYOIq3NNH0jLOCvHg%3D%3D\\u0026trackingId=LcHebt84e7hw0f4KwlnDJw%3D%3D",
+    "url": "https://co.linkedin.com/jobs/view/dise%C3%B1ador-ui-ux-junior-at-atlantic-quantum-innovations-4438635084?position=9\\u0026pageNum=11\\u0026refId=gBPkuQJbtElXsdyqSXAjPg%3D%3D\\u0026trackingId=d8o4WnNalM0cJJTnRBA6EA%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
@@ -321,24 +354,24 @@
   {
     "id": "djs-junioruxdesigne-6",
     "title": "Junior UX Designer",
-    "company": "Jet2.com and Jet2holidays",
-    "location": "Leeds, England, United Kingdom",
-    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-jet2-com-and-jet2holidays-4309777129?position=10\\u0026pageNum=55\\u0026refId=GXhCzlNJwvFthmgPphH13w%3D%3D\\u0026trackingId=bzqM961PbJxy%2Fv6OdH2xgA%3D%3D",
+    "company": "Giorgio Armani",
+    "location": "Milan, Lombardy, Italy",
+    "url": "https://it.linkedin.com/jobs/view/junior-ux-designer-at-giorgio-armani-4332968331?position=7\\u0026pageNum=1\\u0026refId=O%2BSAoASNCwSb6l%2F2z%2B7A5A%3D%3D\\u0026trackingId=VOnSSVJYptu1hRbVYU%2Fcwg%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "Role via DevScanner. Location: Leeds, England, United Kingdom"
+    "description": "Role via DevScanner. Location: Milan, Lombardy, Italy"
   },
   {
-    "id": "djs-junioruxdesigne-7",
-    "title": "Junior UX Designer",
-    "company": "Calero",
-    "location": "Bradford, England, United Kingdom",
-    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-calero-4342954264?position=10\\u0026pageNum=26\\u0026refId=3SuvpQOMKYMOs0GEFcWEkw%3D%3D\\u0026trackingId=M5jEcdZBIzUNH5pwViMQ3Q%3D%3D",
+    "id": "djs-junioruxenginee-7",
+    "title": "Junior UX Engineer",
+    "company": "Yellow Sub AI Group",
+    "location": "Cambridge, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/junior-ux-engineer-at-yellow-sub-ai-group-4335008025?position=10\\u0026pageNum=11\\u0026refId=k533BWvQ%2BpMHQ9rgSXruBg%3D%3D\\u0026trackingId=uNubSytYnNU9qRm19tTZNw%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "Role via DevScanner. Location: Bradford, England, United Kingdom"
+    "description": "Role via DevScanner. Location: Cambridge, England, United Kingdom"
   },
   {
     "id": "djs-junioruxdesigne-8",
@@ -354,38 +387,16 @@
   {
     "id": "djs-junioruxdesigne-9",
     "title": "Junior UX Designer",
-    "company": "Motorola Solutions",
-    "location": "Uxbridge, England, United Kingdom",
-    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-motorola-solutions-4387293596?position=7\\u0026pageNum=48\\u0026refId=RSb0WnBkJcSv20eY4Fw2KQ%3D%3D\\u0026trackingId=5aPMhBt0PaQG8SJ9MK%2Fkxg%3D%3D",
+    "company": "Calero",
+    "location": "Bradford, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-calero-4342954264?position=10\\u0026pageNum=26\\u0026refId=3SuvpQOMKYMOs0GEFcWEkw%3D%3D\\u0026trackingId=M5jEcdZBIzUNH5pwViMQ3Q%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "Role via DevScanner. Location: Uxbridge, England, United Kingdom"
+    "description": "Role via DevScanner. Location: Bradford, England, United Kingdom"
   },
   {
     "id": "djs-junioruxdesigne-10",
-    "title": "Junior UX Designer",
-    "company": "Open Systems Technologies",
-    "location": "Los Angeles, CA",
-    "url": "https://www.linkedin.com/jobs/view/junior-ux-designer-at-open-systems-technologies-4381997867?position=5\\u0026pageNum=29\\u0026refId=VAieZ28UvZqeKdiEBMASGg%3D%3D\\u0026trackingId=yUuDtDMgymT0Q7J8AE7LZg%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Los Angeles, CA"
-  },
-  {
-    "id": "djs-junioruxdesigne-11",
-    "title": "Junior UX Designer",
-    "company": "Opus Recruitment Solutions",
-    "location": "York, England, United Kingdom",
-    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-opus-recruitment-solutions-4389564006?position=2\\u0026pageNum=76\\u0026refId=m%2Fj%2B5FPQtAzc7B%2Bp9y0pWA%3D%3D\\u0026trackingId=hVPVBGuNiBTxIvBmeQ7fPA%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: York, England, United Kingdom"
-  },
-  {
-    "id": "djs-junioruxdesigne-12",
     "title": "Junior UX Designer",
     "company": "Nasdaq",
     "location": "Atlanta, GA",
@@ -396,18 +407,29 @@
     "description": "Role via DevScanner. Location: Atlanta, GA"
   },
   {
-    "id": "djs-junioruxdesigne-13",
+    "id": "djs-junioruxdesigne-11",
     "title": "Junior UX Designer",
-    "company": "Giorgio Armani",
-    "location": "Milan, Lombardy, Italy",
-    "url": "https://it.linkedin.com/jobs/view/junior-ux-designer-at-giorgio-armani-4332968331?position=7\\u0026pageNum=1\\u0026refId=O%2BSAoASNCwSb6l%2F2z%2B7A5A%3D%3D\\u0026trackingId=VOnSSVJYptu1hRbVYU%2Fcwg%3D%3D",
+    "company": "Mobysoft",
+    "location": "Manchester, England, United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/junior-ux-designer-at-mobysoft-4338438784?position=10\\u0026pageNum=23\\u0026refId=uP8h1%2Bie795oXoo%2FSR8KDQ%3D%3D\\u0026trackingId=oo1hhoqP7uNb21Sfc5a1ww%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "Role via DevScanner. Location: Milan, Lombardy, Italy"
+    "description": "Role via DevScanner. Location: Manchester, England, United Kingdom"
   },
   {
-    "id": "djs-juniorfrontendd-14",
+    "id": "djs-junioruxdesigne-12",
+    "title": "Junior UX Designer",
+    "company": "ExecutivePlacements.com",
+    "location": "Atlanta, GA",
+    "url": "https://www.linkedin.com/jobs/view/junior-ux-designer-at-executiveplacements-com-4339840192?position=10\\u0026pageNum=81\\u0026refId=FDKNc%2BSBnE3XYbSxQXpUdg%3D%3D\\u0026trackingId=%2BlY8qUzYbRvwJIbBtCKXiQ%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Atlanta, GA"
+  },
+  {
+    "id": "djs-juniorfrontendd-13",
     "title": "Junior Frontend Developer",
     "company": "Williams Commerce",
     "location": "Leicester, England, United Kingdom",
@@ -418,7 +440,7 @@
     "description": "Role via DevScanner. Location: Leicester, England, United Kingdom"
   },
   {
-    "id": "djs-juniorfrontende-15",
+    "id": "djs-juniorfrontende-14",
     "title": "Junior Frontend Engineer 100% (f/m/d)",
     "company": "Julius Baer",
     "location": "Madrid, Community of Madrid, Spain",
@@ -429,7 +451,7 @@
     "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
   },
   {
-    "id": "djs-juniorsoftwaree-16",
+    "id": "djs-juniorsoftwaree-15",
     "title": "Junior Software Engineer (Frontend Focused)",
     "company": "BigBear.ai",
     "location": "Annapolis Junction, MD",
@@ -440,7 +462,7 @@
     "description": "Role via DevScanner. Location: Annapolis Junction, MD"
   },
   {
-    "id": "djs-juniorwebfronte-17",
+    "id": "djs-juniorwebfronte-16",
     "title": "Junior Web Frontend Developer",
     "company": "Joinrs",
     "location": "Italy",
@@ -451,15 +473,26 @@
     "description": "Role via DevScanner. Location: Italy"
   },
   {
-    "id": "djs-juniorfrontendd-18",
+    "id": "djs-juniorfrontendd-17",
     "title": "Junior Frontend Developer (Remote)",
-    "company": "ExecutivePlacements.com",
-    "location": "Tulsa, OK",
-    "url": "https://www.linkedin.com/jobs/view/junior-frontend-developer-remote-at-executiveplacements-com-4343791786?position=4\\u0026pageNum=2\\u0026refId=zGMvc9TEOwvMCM1tCUppJA%3D%3D\\u0026trackingId=PWQU3ZQmMi1Iub5gbzk9lw%3D%3D",
+    "company": "AI Jobs",
+    "location": "United Kingdom",
+    "url": "https://uk.linkedin.com/jobs/view/junior-frontend-developer-remote-at-ai-jobs-4336166656?position=4\\u0026pageNum=0\\u0026refId=4MeeBrIGk%2Fd8t%2BE0Vjd8Yw%3D%3D\\u0026trackingId=ueUC6l%2BEZcze97mdgzYBVg%3D%3D",
     "source": "💻 DevScanner",
     "date": "09/12/2026",
     "is_junior": true,
-    "description": "Role via DevScanner. Location: Tulsa, OK"
+    "description": "Role via DevScanner. Location: United Kingdom"
+  },
+  {
+    "id": "djs-juniorfrontendd-18",
+    "title": "Junior Frontend Developer (Remote)",
+    "company": "AI Jobs",
+    "location": "Ireland",
+    "url": "https://ie.linkedin.com/jobs/view/junior-frontend-developer-remote-at-ai-jobs-4336097588?position=1\\u0026pageNum=0\\u0026refId=MQ7WbxeF6yPPRgZmea%2BuYg%3D%3D\\u0026trackingId=zj%2BOR2h2Y36aCkNnrCjXaw%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Ireland"
   },
   {
     "id": "djs-juniorfrontendd-19",
@@ -473,29 +506,7 @@
     "description": "Role via DevScanner. Location: Washington, DC"
   },
   {
-    "id": "djs-juniorfrontendd-20",
-    "title": "Junior Frontend Developer / Softwareentwickler:in",
-    "company": "HDI Group",
-    "location": "Hamburg, Hamburg, Germany",
-    "url": "https://de.linkedin.com/jobs/view/junior-frontend-developer-softwareentwickler-in-at-hdi-group-4437789039?position=4\\u0026pageNum=2\\u0026refId=rQsyl2JbRM3Kb4uywI1agA%3D%3D\\u0026trackingId=f82s6nQC0irGJ3joxt2tOg%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Hamburg, Hamburg, Germany"
-  },
-  {
-    "id": "djs-juniorfrontendd-21",
-    "title": "Junior Frontend Developer / Softwareentwickler:in",
-    "company": "HDI Group",
-    "location": "Hamburg, Hamburg, Germany",
-    "url": "https://de.linkedin.com/jobs/view/junior-frontend-developer-softwareentwickler-in-at-hdi-group-4437774448?position=7\\u0026pageNum=4\\u0026refId=Z6S3lzxAHQH7SewcxENlMg%3D%3D\\u0026trackingId=AHbItLugu%2FNZxUJsgEfY9g%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Hamburg, Hamburg, Germany"
-  },
-  {
-    "id": "djs-juniorgraphicde-22",
+    "id": "djs-juniorgraphicde-20",
     "title": "Junior Graphic Designer",
     "company": "Work Force Nexus",
     "location": "Remote, ",
@@ -506,7 +517,7 @@
     "description": "Role via DevScanner. Location: Remote, "
   },
   {
-    "id": "djs-productdesigner-23",
+    "id": "djs-productdesigner-21",
     "title": "Product Designer Junior H/F (Alternance)",
     "company": "WedR",
     "location": "Paris, Île-de-France, France",
@@ -517,7 +528,7 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-juniorgraphicde-24",
+    "id": "djs-juniorgraphicde-22",
     "title": "Junior Graphic Designer",
     "company": "Twine",
     "location": "",
@@ -528,7 +539,7 @@
     "description": "Role via DevScanner. Location: "
   },
   {
-    "id": "djs-designerdiacces-25",
+    "id": "djs-designerdiacces-23",
     "title": "Designer di accessori - Junior Accessories Product Developer",
     "company": "Eurointerim S.p.A.",
     "location": "Bergamo, Lombardy, Italy",
@@ -539,7 +550,7 @@
     "description": "Role via DevScanner. Location: Bergamo, Lombardy, Italy"
   },
   {
-    "id": "djs-juniorproductla-26",
+    "id": "djs-juniorproductla-24",
     "title": "JUNIOR PRODUCT LAYOUT DESIGNER (JUNIOR GRAPHIC DESIGNER)",
     "company": "Mail Shark",
     "location": "Reading, PA",
@@ -550,7 +561,7 @@
     "description": "Role via DevScanner. Location: Reading, PA"
   },
   {
-    "id": "djs-juniorproductde-27",
+    "id": "djs-juniorproductde-25",
     "title": "Junior Product Designer - Audiobooks",
     "company": "Spotify",
     "location": "London, England, United Kingdom",
@@ -561,7 +572,7 @@
     "description": "Role via DevScanner. Location: London, England, United Kingdom"
   },
   {
-    "id": "djs-uxuiproductdesi-28",
+    "id": "djs-uxuiproductdesi-26",
     "title": "UX/UI Product Designer – Junior | Pleno | SR",
     "company": "Accenture Brasil",
     "location": "Greater Recife",
@@ -572,7 +583,7 @@
     "description": "Role via DevScanner. Location: Greater Recife"
   },
   {
-    "id": "djs-alternanceprodu-29",
+    "id": "djs-alternanceprodu-27",
     "title": "Alternance – Product web designer junior (H/F)",
     "company": "Galileo Global Education",
     "location": "Paris, Île-de-France, France",
@@ -583,18 +594,7 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-cdijuniorproduc-30",
-    "title": "CDI - Junior Product Designer, Footwear Performance - W/M",
-    "company": "Salomon",
-    "location": "Annecy, Auvergne-Rhône-Alpes, France",
-    "url": "https://fr.linkedin.com/jobs/view/cdi-junior-product-designer-footwear-performance-w-m-at-salomon-4473723907?position=8\\u0026pageNum=51\\u0026refId=BFGuewrgqTXOlHK8HMUijw%3D%3D\\u0026trackingId=KUpbfA6SkOVlcXygo2Y6Dw%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Annecy, Auvergne-Rhône-Alpes, France"
-  },
-  {
-    "id": "djs-stagejunioruxde-31",
+    "id": "djs-stagejunioruxde-28",
     "title": "Stage - Junior UX Designer & Product owner (H/F)",
     "company": "Citalid",
     "location": "Paris, Île-de-France, France",
@@ -605,7 +605,18 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-uiproductdesign-32",
+    "id": "djs-cdijuniorproduc-29",
+    "title": "CDI - Junior Product Designer, Footwear Performance - W/M",
+    "company": "Salomon",
+    "location": "Annecy, Auvergne-Rhône-Alpes, France",
+    "url": "https://fr.linkedin.com/jobs/view/cdi-junior-product-designer-footwear-performance-w-m-at-salomon-4473723907?position=8\\u0026pageNum=51\\u0026refId=BFGuewrgqTXOlHK8HMUijw%3D%3D\\u0026trackingId=KUpbfA6SkOVlcXygo2Y6Dw%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Annecy, Auvergne-Rhône-Alpes, France"
+  },
+  {
+    "id": "djs-uiproductdesign-30",
     "title": "UI Product Designer Junior | Fintech",
     "company": "Sabina Divosi  -  Headhunter & Talent Partner",
     "location": "Madrid, Community of Madrid, Spain",
@@ -616,7 +627,7 @@
     "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
   },
   {
-    "id": "djs-juniorproductde-33",
+    "id": "djs-juniorproductde-31",
     "title": "Junior Product Designer - UI/UX",
     "company": "devlab:studio®",
     "location": "Madrid, Community of Madrid, Spain",
@@ -627,18 +638,7 @@
     "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
   },
   {
-    "id": "djs-juniorproductde-34",
-    "title": "Junior Product Designer",
-    "company": "Attensi",
-    "location": "Oslo, Oslo, Norway",
-    "url": "https://no.linkedin.com/jobs/view/junior-product-designer-at-attensi-4448277490?position=10\\u0026pageNum=53\\u0026refId=7m%2BNmiauCZVRx2OuUZWK0A%3D%3D\\u0026trackingId=fzvjorBmg54%2Fb37QPoldeA%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Oslo, Oslo, Norway"
-  },
-  {
-    "id": "djs-juniorproductde-35",
+    "id": "djs-juniorproductde-32",
     "title": "Junior Product Designer",
     "company": "Tacto",
     "location": "Munich, Bavaria, Germany",
@@ -649,7 +649,18 @@
     "description": "Role via DevScanner. Location: Munich, Bavaria, Germany"
   },
   {
-    "id": "djs-juniorproductde-36",
+    "id": "djs-juniorproductde-33",
+    "title": "Junior Product Designer",
+    "company": "Attensi",
+    "location": "Oslo, Oslo, Norway",
+    "url": "https://no.linkedin.com/jobs/view/junior-product-designer-at-attensi-4448277490?position=10\\u0026pageNum=53\\u0026refId=7m%2BNmiauCZVRx2OuUZWK0A%3D%3D\\u0026trackingId=fzvjorBmg54%2Fb37QPoldeA%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Oslo, Oslo, Norway"
+  },
+  {
+    "id": "djs-juniorproductde-34",
     "title": "Junior Product Designer",
     "company": "OLX",
     "location": "Barcelona, Catalonia, Spain",
@@ -693,6 +704,17 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
+    "id": "bb-it-1023745605",
+    "title": "Ui Designer Intern Unox Spa Padua Veneto",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/ui-designer-intern-unox-spa-padua-veneto--t7xk-1023745605",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
     "id": "bb-it-2497991970",
     "title": "Creative Ux Designer Motion Designer Torino Capgemini Turin",
     "company": "beBee Network",
@@ -715,11 +737,33 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
+    "id": "bb-it-1018181496",
+    "title": "Ui Engineer Lumitai",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/ui-engineer-lumitai--t7xk-1018181496",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
     "id": "bb-it-2494083455",
     "title": "Ux Designer Bending Spoons Roma",
     "company": "beBee Network",
     "location": "IT",
     "url": "https://bebee.com/it/job/ux-designer-bending-spoons-roma--fj-2494083455",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-it-1019160537",
+    "title": "2D Ui Motion Designer Spine Animator Jobgether",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/2d-ui-motion-designer-spine-animator-jobgether--t7xk-1019160537",
     "source": "🐝 beBee (IT)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -737,33 +781,11 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
-    "id": "bb-it-1018181496",
-    "title": "Ui Engineer Lumitai",
+    "id": "bb-it-2501344607",
+    "title": "Digital Ux Designer Versace Milan",
     "company": "beBee Network",
     "location": "IT",
-    "url": "https://bebee.com/it/job/ui-engineer-lumitai--t7xk-1018181496",
-    "source": "🐝 beBee (IT)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-it--994312437",
-    "title": "Ux Designer Intern Sede Napoli Ciaopeople Media Group Napoli Campania",
-    "company": "beBee Network",
-    "location": "IT",
-    "url": "https://bebee.com/it/job/ux-designer-intern-sede-napoli-ciaopeople-media-group-napoli-campania--t7xk-994312437",
-    "source": "🐝 beBee (IT)",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-it-1019160537",
-    "title": "2D Ui Motion Designer Spine Animator Jobgether",
-    "company": "beBee Network",
-    "location": "IT",
-    "url": "https://bebee.com/it/job/2d-ui-motion-designer-spine-animator-jobgether--t7xk-1019160537",
+    "url": "https://bebee.com/it/job/digital-ux-designer-versace-milan--fj-2501344607",
     "source": "🐝 beBee (IT)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -781,17 +803,6 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
-    "id": "bb-it-2501344607",
-    "title": "Digital Ux Designer Versace Milan",
-    "company": "beBee Network",
-    "location": "IT",
-    "url": "https://bebee.com/it/job/digital-ux-designer-versace-milan--fj-2501344607",
-    "source": "🐝 beBee (IT)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
-  },
-  {
     "id": "bb-it-2469723086",
     "title": "Ux Designer Associate Publicis Groupe Holdings Bv Milan",
     "company": "beBee Network",
@@ -800,6 +811,39 @@
     "source": "🐝 beBee (IT)",
     "date": "09/12/2026",
     "is_junior": true,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-it--994312437",
+    "title": "Ux Designer Intern Sede Napoli Ciaopeople Media Group Napoli Campania",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/ux-designer-intern-sede-napoli-ciaopeople-media-group-napoli-campania--t7xk-994312437",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-it-1023067848",
+    "title": "Product Designer 5 Years Moveax Rome Latium",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/product-designer-5-years-moveax-rome-latium--t7xk-1023067848",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-it-1023066741",
+    "title": "Product Designer 2 4 Years Moveax Rome Latium",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/product-designer-2-4-years-moveax-rome-latium--t7xk-1023066741",
+    "source": "🐝 beBee (IT)",
+    "date": "09/12/2026",
+    "is_junior": false,
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
@@ -957,22 +1001,22 @@
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
-    "id": "bb-es--993463340",
-    "title": "Ux Designer Gotrendier Barcelona Catalonia",
+    "id": "bb-es-1019664996",
+    "title": "Ux Designer Sage Barcelona Catalonia",
     "company": "beBee Network",
     "location": "ES",
-    "url": "https://bebee.com/es/job/ux-designer-gotrendier-barcelona-catalonia--t7xk-993463340",
+    "url": "https://bebee.com/es/job/ux-designer-sage-barcelona-catalonia--t7xk-1019664996",
     "source": "🐝 beBee (ES)",
     "date": "09/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
-    "id": "bb-es-1019664996",
-    "title": "Ux Designer Sage Barcelona Catalonia",
+    "id": "bb-es--993463340",
+    "title": "Ux Designer Gotrendier Barcelona Catalonia",
     "company": "beBee Network",
     "location": "ES",
-    "url": "https://bebee.com/es/job/ux-designer-sage-barcelona-catalonia--t7xk-1019664996",
+    "url": "https://bebee.com/es/job/ux-designer-gotrendier-barcelona-catalonia--t7xk-993463340",
     "source": "🐝 beBee (ES)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1012,66 +1056,22 @@
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
-    "id": "bb-es-1020491406",
-    "title": "Staff Product Designer 100 Remote Within Spain Docplanner Barcelona Catalonia",
+    "id": "bb-es-1022629812",
+    "title": "Product Designer Developer Drowsy Sleep Co Barcelona Catalonia",
     "company": "beBee Network",
     "location": "ES",
-    "url": "https://bebee.com/es/job/staff-product-designer-100-remote-within-spain-docplanner-barcelona-catalonia--t7xk-1020491406",
+    "url": "https://bebee.com/es/job/product-designer-developer-drowsy-sleep-co-barcelona-catalonia--t7xk-1022629812",
     "source": "🐝 beBee (ES)",
     "date": "09/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
-    "id": "bb-es-2498041732",
-    "title": "Staff Product Designer Ai Products Payward",
+    "id": "bb-es-1023995618",
+    "title": "Frontend Developer Scalian Spain Madrid Community Of Madrid",
     "company": "beBee Network",
     "location": "ES",
-    "url": "https://bebee.com/es/job/staff-product-designer-ai-products-payward--fj-2498041732",
-    "source": "🐝 beBee (ES)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-es--988885593",
-    "title": "Product Designer Platform Revolut Madrid Madrid Provincia",
-    "company": "beBee Network",
-    "location": "ES",
-    "url": "https://bebee.com/es/job/product-designer-platform-revolut-madrid-madrid-provincia--t7xk-988885593",
-    "source": "🐝 beBee (ES)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-es-1004959100",
-    "title": "Frontend Engineer Stayforlong Barcelona Catalonia",
-    "company": "beBee Network",
-    "location": "ES",
-    "url": "https://bebee.com/es/job/frontend-engineer-stayforlong-barcelona-catalonia--t7xk-1004959100",
-    "source": "🐝 beBee (ES)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-es-2502872445",
-    "title": "Frontend Developer React Sopra Steria Madrid",
-    "company": "beBee Network",
-    "location": "ES",
-    "url": "https://bebee.com/es/job/frontend-developer-react-sopra-steria-madrid--fj-2502872445",
-    "source": "🐝 beBee (ES)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-es-1005946175",
-    "title": "Frontend Developer React Sopra Steria Madrid Community Of Madrid",
-    "company": "beBee Network",
-    "location": "ES",
-    "url": "https://bebee.com/es/job/frontend-developer-react-sopra-steria-madrid-community-of-madrid--t7xk-1005946175",
+    "url": "https://bebee.com/es/job/frontend-developer-scalian-spain-madrid-community-of-madrid--t7xk-1023995618",
     "source": "🐝 beBee (ES)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1083,6 +1083,28 @@
     "company": "beBee Network",
     "location": "DE",
     "url": "https://bebee.com/de/job/ux-designer-netrolynx-ai--t7xk-1017886712",
+    "source": "🐝 beBee (DE)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-de-1024497191",
+    "title": "Ux Designer Douglas Dusseldorf North Rhine Westphalia",
+    "company": "beBee Network",
+    "location": "DE",
+    "url": "https://bebee.com/de/job/ux-designer-douglas-dusseldorf-north-rhine-westphalia--t7xk-1024497191",
+    "source": "🐝 beBee (DE)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-de-1024494806",
+    "title": "Ux Designer Douglas Dusseldorf North Rhine Westphalia",
+    "company": "beBee Network",
+    "location": "DE",
+    "url": "https://bebee.com/de/job/ux-designer-douglas-dusseldorf-north-rhine-westphalia--t7xk-1024494806",
     "source": "🐝 beBee (DE)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1122,61 +1144,6 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-1016121547",
-    "title": "Quereinsteiger Gesucht Werde Ux Designer Mit Ki Syntex Sankt Augustin",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/quereinsteiger-gesucht-werde-ux-designer-mit-ki-syntex-sankt-augustin--t7xk-1016121547",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1016087600",
-    "title": "Quereinsteiger Gesucht Werde Ux Designer Mit Ki Syntex Potsdam",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/quereinsteiger-gesucht-werde-ux-designer-mit-ki-syntex-potsdam--t7xk-1016087600",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1016117159",
-    "title": "Quereinsteiger Gesucht Werde Ux Designer Mit Ki Syntex Hildesheim",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/quereinsteiger-gesucht-werde-ux-designer-mit-ki-syntex-hildesheim--t7xk-1016117159",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1016117166",
-    "title": "Quereinsteiger Gesucht Werde Ux Designer Mit Ki Syntex Garbsen",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/quereinsteiger-gesucht-werde-ux-designer-mit-ki-syntex-garbsen--t7xk-1016117166",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1016121548",
-    "title": "Quereinsteiger Gesucht Werde Ux Designer Mit Ki Syntex Neuss",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/quereinsteiger-gesucht-werde-ux-designer-mit-ki-syntex-neuss--t7xk-1016121548",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-de-1019814641",
     "title": "Product Designer Matterhorn Early Access Prod Fran Ludwigshafen Am Rhein Rp Germany",
     "company": "beBee Network",
@@ -1199,39 +1166,6 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-1007732009",
-    "title": "Simulation Product Designer All Genders Stark Germany Munich Bavaria Germany",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/simulation-product-designer-all-genders-stark-germany-munich-bavaria-germany--t7xk-1007732009",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1005340722",
-    "title": "Frontend Developer Taskverse",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-taskverse--t7xk-1005340722",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1012326399",
-    "title": "Frontend Developer Code Compass Munich Bavaria",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-code-compass-munich-bavaria--t7xk-1012326399",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-de-1011593048",
     "title": "Werkstudent Softwareentwicklung Frontend Instaffo Munchen Bayern De",
     "company": "beBee Network",
@@ -1243,55 +1177,22 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-1019609071",
-    "title": "Frontend Entwickler Instaffo Munchen Bayern De",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-entwickler-instaffo-munchen-bayern-de--t7xk-1019609071",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1009017109",
-    "title": "Softwareentwickler Frontend Brandad Furth Bayern De",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/softwareentwickler-frontend-brandad-furth-bayern-de--t7xk-1009017109",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1010523228",
-    "title": "Frontend Developer Fensterborse Verden Gmbh Verden Niedersachsen De",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-fensterborse-verden-gmbh-verden-niedersachsen-de--t7xk-1010523228",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-1009747427",
-    "title": "Frontend Developer Dmg Mori Pfronten Bayern De",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-dmg-mori-pfronten-bayern-de--t7xk-1009747427",
-    "source": "🐝 beBee (DE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-fr-1016265357",
     "title": "Alternante Ux Ui Designer Groupe Igf France",
     "company": "beBee Network",
     "location": "FR",
     "url": "https://bebee.com/fr/job/alternante-ux-ui-designer-groupe-igf-france--t7xk-1016265357",
+    "source": "🐝 beBee (FR)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-fr-1023281018",
+    "title": "Ux Designer Confirmee Vente Uniquecom Greater Paris Metropolitan Region",
+    "company": "beBee Network",
+    "location": "FR",
+    "url": "https://bebee.com/fr/job/ux-designer-confirmee-vente-uniquecom-greater-paris-metropolitan-region--t7xk-1023281018",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1342,33 +1243,22 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1003300843",
-    "title": "Product Designer Ux Saas B2B Link Consulting Sas 15 Rue De Verdun 31000 Toulouse France",
+    "id": "bb-fr-onq-186963",
+    "title": "Ui Ai Creative Designer Tediber Paris",
     "company": "beBee Network",
     "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-ux-saas-b2b-link-consulting-sas-15-rue-de-verdun-31000-toulouse-france--t7xk-1003300843",
+    "url": "https://bebee.com/fr/job/ui-ai-creative-designer-tediber-paris--vonq-186963",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1019001465",
-    "title": "Stage Designer Graphisme Ui Et Ou Produit Thales Brest Brittany",
+    "id": "bb-fr-1022916420",
+    "title": "Ux Consort Group Lille France",
     "company": "beBee Network",
     "location": "FR",
-    "url": "https://bebee.com/fr/job/stage-designer-graphisme-ui-et-ou-produit-thales-brest-brittany--t7xk-1019001465",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-fr-1010363093",
-    "title": "Ux Designer Taskverse",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/ux-designer-taskverse--t7xk-1010363093",
+    "url": "https://bebee.com/fr/job/ux-consort-group-lille-france--t7xk-1022916420",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1397,22 +1287,22 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1011916643",
-    "title": "Ux Designer Scalian Montpellier",
+    "id": "bb-fr-1010363093",
+    "title": "Ux Designer Taskverse",
     "company": "beBee Network",
     "location": "FR",
-    "url": "https://bebee.com/fr/job/ux-designer-scalian-montpellier--t7xk-1011916643",
+    "url": "https://bebee.com/fr/job/ux-designer-taskverse--t7xk-1010363093",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1006280488",
-    "title": "Ux Designer Experimente Aubay Paris",
+    "id": "bb-fr-1011916643",
+    "title": "Ux Designer Scalian Montpellier",
     "company": "beBee Network",
     "location": "FR",
-    "url": "https://bebee.com/fr/job/ux-designer-experimente-aubay-paris--t7xk-1006280488",
+    "url": "https://bebee.com/fr/job/ux-designer-scalian-montpellier--t7xk-1011916643",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1441,6 +1331,39 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
+    "id": "bb-fr-1023550396",
+    "title": "Staff Product Designer Pennylane Paris 75",
+    "company": "beBee Network",
+    "location": "FR",
+    "url": "https://bebee.com/fr/job/staff-product-designer-pennylane-paris-75--t7xk-1023550396",
+    "source": "🐝 beBee (FR)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-fr-1024041164",
+    "title": "Staff Product Designer Pennylane Paris Ile De",
+    "company": "beBee Network",
+    "location": "FR",
+    "url": "https://bebee.com/fr/job/staff-product-designer-pennylane-paris-ile-de--t7xk-1024041164",
+    "source": "🐝 beBee (FR)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-fr-1021675727",
+    "title": "Freelance Product Designer Prelude Preludeso Paris Ile De France Fr",
+    "company": "beBee Network",
+    "location": "FR",
+    "url": "https://bebee.com/fr/job/freelance-product-designer-prelude-preludeso-paris-ile-de-france-fr--t7xk-1021675727",
+    "source": "🐝 beBee (FR)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
+  },
+  {
     "id": "bb-fr-1007707620",
     "title": "Product Designer Groupe Igf France",
     "company": "beBee Network",
@@ -1463,17 +1386,6 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1011749453",
-    "title": "Product Designer Alan Allman Associates Paris Paris France Bordeaux France Marseille France Lyon Fra",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-alan-allman-associates-paris-paris-france-bordeaux-france-marseille-france-lyon-fra--t7xk-1011749453",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
     "id": "bb-fr-1008497240",
     "title": "Product Designer Paris Hm Paris",
     "company": "beBee Network",
@@ -1485,33 +1397,11 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-1018445705",
-    "title": "Product Designer Nexton Lille Hauts De",
+    "id": "bb-fr-1021777142",
+    "title": "Product Designer Free Work Lyon Auvergne Rhone Alpes",
     "company": "beBee Network",
     "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-nexton-lille-hauts-de--t7xk-1018445705",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-fr-1018429059",
-    "title": "Product Designer Nexton Lille 59",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-nexton-lille-59--t7xk-1018429059",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-fr-1019656795",
-    "title": "Product Designer Malt Paris Ile De France Fr",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-malt-paris-ile-de-france-fr--t7xk-1019656795",
+    "url": "https://bebee.com/fr/job/product-designer-free-work-lyon-auvergne-rhone-alpes--t7xk-1021777142",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1529,33 +1419,11 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-2502281104",
-    "title": "Developpeur Frontend Angular Klanik Montpellier",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/developpeur-frontend-angular-klanik-montpellier--fj-2502281104",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
     "id": "bb-fr-1019592784",
     "title": "Ingenieur Logiciel Frontend Ihm Station Sol Delair Labege 31",
     "company": "beBee Network",
     "location": "FR",
     "url": "https://bebee.com/fr/job/ingenieur-logiciel-frontend-ihm-station-sol-delair-labege-31--t7xk-1019592784",
-    "source": "🐝 beBee (FR)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-fr-1020371842",
-    "title": "Ingenieur Logiciel Frontend Ihm Station Sol Delair Delair Toulouse Occitanie Fr",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/ingenieur-logiciel-frontend-ihm-station-sol-delair-delair-toulouse-occitanie-fr--t7xk-1020371842",
     "source": "🐝 beBee (FR)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1606,17 +1474,6 @@
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-2492654926",
-    "title": "Ux Designer Realworks Amsterdam",
-    "company": "beBee Network",
-    "location": "NL",
-    "url": "https://bebee.com/nl/job/ux-designer-realworks-amsterdam--fj-2492654926",
-    "source": "🐝 beBee (NL)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
-  },
-  {
     "id": "bb-nl-1018325443",
     "title": "Meewerkstage Product Designer Gbo Innovation Makers Helmond North Brabant",
     "company": "beBee Network",
@@ -1633,6 +1490,28 @@
     "company": "beBee Network",
     "location": "NL",
     "url": "https://bebee.com/nl/job/product-designer-cloud-mendix-rotterdam-south-holland--t7xk-1010754962",
+    "source": "🐝 beBee (NL)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-nl-1022929873",
+    "title": "Frontend Developer Agap2 Netherlands Rotterdam South Holland",
+    "company": "beBee Network",
+    "location": "NL",
+    "url": "https://bebee.com/nl/job/frontend-developer-agap2-netherlands-rotterdam-south-holland--t7xk-1022929873",
+    "source": "🐝 beBee (NL)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-nl-1022194516",
+    "title": "Frontend Developer Circlewise Den Bosch",
+    "company": "beBee Network",
+    "location": "NL",
+    "url": "https://bebee.com/nl/job/frontend-developer-circlewise-den-bosch--t7xk-1022194516",
     "source": "🐝 beBee (NL)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1661,15 +1540,15 @@
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-s-nl-10425",
-    "title": "Junior Frontend Engineer Werken Bij Belsimpel Groningen",
+    "id": "bb-ie-1024694895",
+    "title": "Ui Software Engineer Acuity Inc Ie",
     "company": "beBee Network",
-    "location": "NL",
-    "url": "https://bebee.com/nl/job/junior-frontend-engineer-werken-bij-belsimpel-groningen--ss-nl-10425",
-    "source": "🐝 beBee (NL)",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/ui-software-engineer-acuity-inc-ie--t7xk-1024694895",
+    "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
     "id": "bb-ie-1019143116",
@@ -1694,17 +1573,6 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
-    "id": "bb-ie--990817522",
-    "title": "Junior Digital Product Designer Ux Ui Churchfield Home Services Crossmolina County Mayo",
-    "company": "beBee Network",
-    "location": "IE",
-    "url": "https://bebee.com/ie/job/junior-digital-product-designer-ux-ui-churchfield-home-services-crossmolina-county-mayo--t7xk-990817522",
-    "source": "🐝 beBee (IE)",
-    "date": "09/12/2026",
-    "is_junior": true,
-    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-ie-2459312365",
     "title": "Mobile Ui Designer Bjak",
     "company": "beBee Network",
@@ -1716,22 +1584,22 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
+    "id": "bb-ie--990817522",
+    "title": "Junior Digital Product Designer Ux Ui Churchfield Home Services Crossmolina County Mayo",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/junior-digital-product-designer-ux-ui-churchfield-home-services-crossmolina-county-mayo--t7xk-990817522",
+    "source": "🐝 beBee (IE)",
+    "date": "09/12/2026",
+    "is_junior": true,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
     "id": "bb-ie--981668168",
     "title": "Ux Designer B2B Travel App Jobgether",
     "company": "beBee Network",
     "location": "IE",
     "url": "https://bebee.com/ie/job/ux-designer-b2b-travel-app-jobgether--t7xk-981668168",
-    "source": "🐝 beBee (IE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-ie-a-23961693",
-    "title": "Ux Designer B2B Travel App Jobgether",
-    "company": "beBee Network",
-    "location": "IE",
-    "url": "https://bebee.com/ie/job/ux-designer-b2b-travel-app-jobgether--jobs-sea-23961693",
     "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1749,11 +1617,33 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
+    "id": "bb-ie-a-23961693",
+    "title": "Ux Designer B2B Travel App Jobgether",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/ux-designer-b2b-travel-app-jobgether--jobs-sea-23961693",
+    "source": "🐝 beBee (IE)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
     "id": "bb-ie-1018606153",
     "title": "Product Designer Bizimply Dublin County Dublin",
     "company": "beBee Network",
     "location": "IE",
     "url": "https://bebee.com/ie/job/product-designer-bizimply-dublin-county-dublin--t7xk-1018606153",
+    "source": "🐝 beBee (IE)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-ie-1022592205",
+    "title": "Product Designer Bizimply Ie",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/product-designer-bizimply-ie--t7xk-1022592205",
     "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1782,11 +1672,11 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
-    "id": "bb-ie--994166029",
-    "title": "Product Designer Front Of House Team Phorest Dublin 1 County Dublin",
+    "id": "bb-ie-1024571842",
+    "title": "Product Owner Game Designer Crash Instant Games Only Jobgether Ireland",
     "company": "beBee Network",
     "location": "IE",
-    "url": "https://bebee.com/ie/job/product-designer-front-of-house-team-phorest-dublin-1-county-dublin--t7xk-994166029",
+    "url": "https://bebee.com/ie/job/product-owner-game-designer-crash-instant-games-only-jobgether-ireland--t7xk-1024571842",
     "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1798,6 +1688,17 @@
     "company": "beBee Network",
     "location": "IE",
     "url": "https://bebee.com/ie/job/frontend-developer-sigmar-recruitment-dublin-county-dublin--t7xk-994097957",
+    "source": "🐝 beBee (IE)",
+    "date": "09/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-ie--992948448",
+    "title": "Frontend Engineering Supervisor Jobgether",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/frontend-engineering-supervisor-jobgether--t7xk-992948448",
     "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
     "is_junior": false,
@@ -1820,17 +1721,6 @@
     "company": "beBee Network",
     "location": "IE",
     "url": "https://bebee.com/ie/job/frontend-developer-test-triangle-dublin--fj-2493406388",
-    "source": "🐝 beBee (IE)",
-    "date": "09/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-ie--992948448",
-    "title": "Frontend Engineering Supervisor Jobgether",
-    "company": "beBee Network",
-    "location": "IE",
-    "url": "https://bebee.com/ie/job/frontend-engineering-supervisor-jobgether--t7xk-992948448",
     "source": "🐝 beBee (IE)",
     "date": "09/12/2026",
     "is_junior": false,
