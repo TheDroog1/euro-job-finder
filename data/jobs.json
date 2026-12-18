@@ -11,17 +11,6 @@
     "description": "$15"
   },
   {
-    "id": "jtbd-productdesigner",
-    "title": "Product designer",
-    "company": "Magma Math",
-    "location": "Stockholm (Sweden)",
-    "url": "https://career.magma.se/jobs/8338699-product-designer",
-    "source": "✨ Jobstobedone",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "$16"
-  },
-  {
     "id": "jtbd-uxresearcheri",
     "title": "UX Researcher I",
     "company": "Elsevier",
@@ -30,7 +19,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$17"
+    "description": "$16"
   },
   {
     "id": "jtbd-junioruxuidesignerainativeprocess",
@@ -41,18 +30,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$18"
-  },
-  {
-    "id": "jtbd-uxuidesignerapprentice",
-    "title": "UX/UI Designer Apprentice",
-    "company": "Forvia",
-    "location": "Paris, France",
-    "url": "https://jobs.faurecia.com/careers?pid=563087417258881&domain=faurecia.com&src=SNS-10480",
-    "source": "✨ Jobstobedone",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "$19"
+    "description": "$17"
   },
   {
     "id": "jtbd-interndesignuiuxmwd",
@@ -63,7 +41,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$1a"
+    "description": "$18"
   },
   {
     "id": "jtbd-productdesigninternship",
@@ -74,7 +52,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$1b"
+    "description": "$19"
   },
   {
     "id": "jtbd-earlycareerproductdesignermobileappconsu",
@@ -85,7 +63,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$1c"
+    "description": "$1a"
   },
   {
     "id": "jtbd-juniorproductmanagerinternship",
@@ -96,7 +74,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$1d"
+    "description": "$1b"
   },
   {
     "id": "jtbd-uxintern",
@@ -107,18 +85,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$1e"
-  },
-  {
-    "id": "jtbd-servicedesignintern",
-    "title": "Service Design Intern",
-    "company": "Cerved",
-    "location": "Milan, Italy",
-    "url": "https://cerved.wd3.myworkdayjobs.com/it-IT/Cerved/job/San-Donato-Milanese-Italy/Service-Design-Intern_R-0000003591",
-    "source": "✨ Jobstobedone",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "$1f"
+    "description": "$1c"
   },
   {
     "id": "jtbd-uidesignerintern",
@@ -129,7 +96,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$20"
+    "description": "$1d"
   },
   {
     "id": "jtbd-stageuxdesign",
@@ -140,7 +107,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$21"
+    "description": "$1e"
   },
   {
     "id": "jtbd-designengineereu",
@@ -151,7 +118,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$22"
+    "description": "$1f"
   },
   {
     "id": "jtbd-productdesigneruxuin",
@@ -162,7 +129,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$23"
+    "description": "$20"
   },
   {
     "id": "jtbd-productdesigneruxhci",
@@ -173,7 +140,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$25"
+    "description": "$22"
   },
   {
     "id": "jtbd-productdesignerdesignsystems",
@@ -184,7 +151,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$26"
+    "description": "$23"
   },
   {
     "id": "jtbd-uxresearcher",
@@ -195,7 +162,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$27"
+    "description": "$24"
   },
   {
     "id": "jtbd-junioruxuidesigners",
@@ -206,7 +173,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$28"
+    "description": "$25"
   },
   {
     "id": "jtbd-productdesignergraduatedevelopmentprogra",
@@ -217,7 +184,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$29"
+    "description": "$26"
   },
   {
     "id": "jtbd-uiuxdesignerproductdesigner",
@@ -228,7 +195,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$2a"
+    "description": "$27"
   },
   {
     "id": "jtbd-uidesigner",
@@ -239,7 +206,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$2b"
+    "description": "$28"
   },
   {
     "id": "jtbd-uxdesigner",
@@ -250,7 +217,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$2c"
+    "description": "$29"
   },
   {
     "id": "jtbd-productdesigninternshipprogram",
@@ -261,7 +228,7 @@
     "source": "✨ Jobstobedone",
     "date": "18/12/2026",
     "is_junior": true,
-    "description": "$2d"
+    "description": "$2a"
   },
   {
     "id": "djs-cheffedeprojetu-0",
@@ -319,7 +286,18 @@
     "description": "Role via DevScanner. Location: Barranquilla, Atlántico, Colombia"
   },
   {
-    "id": "djs-uxuidesignerhf-5",
+    "id": "djs-uxdesignerjunio-5",
+    "title": "UX Designer Junior",
+    "company": "EY",
+    "location": "Bogota, D.C., Capital District, Colombia",
+    "url": "https://co.linkedin.com/jobs/view/ux-designer-junior-at-ey-4489020907?position=5\\u0026pageNum=82\\u0026refId=EwzwTJkEXhvjmjpXG%2FbFKg%3D%3D\\u0026trackingId=PuCn%2FxpV3aaPt65Bq4Totg%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "18/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Bogota, D.C., Capital District, Colombia"
+  },
+  {
+    "id": "djs-uxuidesignerhf-6",
     "title": "UX/UI Designer (H/F)",
     "company": "UX-Republic",
     "location": "Woluwe-Saint-Pierre, Belgium",
@@ -330,7 +308,7 @@
     "description": "Role via DevScanner. Location: Woluwe-Saint-Pierre, Belgium"
   },
   {
-    "id": "djs-junioruxdesigne-6",
+    "id": "djs-junioruxdesigne-7",
     "title": "Junior UX Designer",
     "company": "Giorgio Armani",
     "location": "Milan, Lombardy, Italy",
@@ -341,7 +319,7 @@
     "description": "Role via DevScanner. Location: Milan, Lombardy, Italy"
   },
   {
-    "id": "djs-junioruxenginee-7",
+    "id": "djs-junioruxenginee-8",
     "title": "Junior UX Engineer",
     "company": "Yellow Sub AI Group",
     "location": "Cambridge, England, United Kingdom",
@@ -352,7 +330,7 @@
     "description": "Role via DevScanner. Location: Cambridge, England, United Kingdom"
   },
   {
-    "id": "djs-junioruxdesigne-8",
+    "id": "djs-junioruxdesigne-9",
     "title": "Junior UX Designer",
     "company": "Calero",
     "location": "Royal Tunbridge Wells, England, United Kingdom",
@@ -363,7 +341,7 @@
     "description": "Role via DevScanner. Location: Royal Tunbridge Wells, England, United Kingdom"
   },
   {
-    "id": "djs-junioruxdesigne-9",
+    "id": "djs-junioruxdesigne-10",
     "title": "Junior UX Designer",
     "company": "Calero",
     "location": "Bradford, England, United Kingdom",
@@ -374,7 +352,7 @@
     "description": "Role via DevScanner. Location: Bradford, England, United Kingdom"
   },
   {
-    "id": "djs-junioruxdesigne-10",
+    "id": "djs-junioruxdesigne-11",
     "title": "Junior UX Designer",
     "company": "Nasdaq",
     "location": "Atlanta, GA",
@@ -385,7 +363,7 @@
     "description": "Role via DevScanner. Location: Atlanta, GA"
   },
   {
-    "id": "djs-junioruxdesigne-11",
+    "id": "djs-junioruxdesigne-12",
     "title": "Junior UX Designer",
     "company": "Mobysoft",
     "location": "Manchester, England, United Kingdom",
@@ -396,7 +374,7 @@
     "description": "Role via DevScanner. Location: Manchester, England, United Kingdom"
   },
   {
-    "id": "djs-junioruxdesigne-12",
+    "id": "djs-junioruxdesigne-13",
     "title": "Junior UX Designer",
     "company": "ExecutivePlacements.com",
     "location": "Atlanta, GA",
@@ -407,7 +385,7 @@
     "description": "Role via DevScanner. Location: Atlanta, GA"
   },
   {
-    "id": "djs-frontenddevelop-13",
+    "id": "djs-frontenddevelop-14",
     "title": "Frontend Developer Junior",
     "company": "Enginium",
     "location": "Italy",
@@ -418,7 +396,7 @@
     "description": "Role via DevScanner. Location: Italy"
   },
   {
-    "id": "djs-juniorwebfronte-14",
+    "id": "djs-juniorwebfronte-15",
     "title": "Junior Web Frontend Engineer - JS, CSS, React, Flutter",
     "company": "Joinrs",
     "location": "Italy",
@@ -429,29 +407,7 @@
     "description": "Role via DevScanner. Location: Italy"
   },
   {
-    "id": "djs-juniorfrontende-15",
-    "title": "Junior Frontend Engineer 100% (f/m/d)",
-    "company": "Julius Baer",
-    "location": "Madrid, Community of Madrid, Spain",
-    "url": "https://es.linkedin.com/jobs/view/junior-frontend-engineer-100%25-f-m-d-at-julius-baer-4484952294?position=3\\u0026pageNum=3\\u0026refId=1P2CYnbIxy1wCg3OXCGPtA%3D%3D\\u0026trackingId=UgqUTUcUgRaeDBLQtFfuvg%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
-  },
-  {
     "id": "djs-juniorfrontende-16",
-    "title": "Junior Frontend Engineer 100% (f/m/d)",
-    "company": "Julius Baer",
-    "location": "Madrid, Community of Madrid, Spain",
-    "url": "https://es.linkedin.com/jobs/view/junior-frontend-engineer-100%25-f-m-d-at-julius-baer-4499408101?position=5\\u0026pageNum=24\\u0026refId=wdwRGTCJYVrmAMg8cfE3%2Fg%3D%3D\\u0026trackingId=LaNNbhJfhlZlbQhubciIoA%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
-  },
-  {
-    "id": "djs-juniorfrontende-17",
     "title": "(Junior) Frontend Engineer — Broker (m/f/x)",
     "company": "Scalable Capital",
     "location": "Munich, Bavaria, Germany",
@@ -462,18 +418,40 @@
     "description": "Role via DevScanner. Location: Munich, Bavaria, Germany"
   },
   {
-    "id": "djs-juniorsoftwaree-18",
+    "id": "djs-juniorfrontende-17",
+    "title": "Junior Frontend Engineer 100% (f/m/d)",
+    "company": "Julius Baer",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/junior-frontend-engineer-100%25-f-m-d-at-julius-baer-4484952294?position=3\\u0026pageNum=3\\u0026refId=1P2CYnbIxy1wCg3OXCGPtA%3D%3D\\u0026trackingId=UgqUTUcUgRaeDBLQtFfuvg%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "18/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
+  },
+  {
+    "id": "djs-juniorfrontende-18",
+    "title": "Junior Frontend Engineer 100% (f/m/d)",
+    "company": "Julius Baer",
+    "location": "Madrid, Community of Madrid, Spain",
+    "url": "https://es.linkedin.com/jobs/view/junior-frontend-engineer-100%25-f-m-d-at-julius-baer-4499408101?position=4\\u0026pageNum=24\\u0026refId=w4iT19WCg1isK%2FMc6KwS%2BQ%3D%3D\\u0026trackingId=pSKRlwlPsyKJxniMMEhG%2Fg%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "18/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
+  },
+  {
+    "id": "djs-juniorsoftwaree-19",
     "title": "Junior Software Engineer (Frontend Focused)",
     "company": "BigBear.ai",
     "location": "Annapolis Junction, MD",
-    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-frontend-focused-at-bigbear-ai-4438365945?position=7\\u0026pageNum=68\\u0026refId=Tzw55r6bv4%2Bu2IUEmnUTxQ%3D%3D\\u0026trackingId=e4Qy2oA0uHzs51tHBvZRSg%3D%3D",
+    "url": "https://www.linkedin.com/jobs/view/junior-software-engineer-frontend-focused-at-bigbear-ai-4438365945?position=10\\u0026pageNum=18\\u0026refId=7MMvc7ycFumeCGETH3rn4w%3D%3D\\u0026trackingId=6zjK8SBsY6jIS2dkDH2ERw%3D%3D",
     "source": "💻 DevScanner",
     "date": "18/12/2026",
     "is_junior": true,
     "description": "Role via DevScanner. Location: Annapolis Junction, MD"
   },
   {
-    "id": "djs-juniorfrontendd-19",
+    "id": "djs-juniorfrontendd-20",
     "title": "Junior Frontend Developer (Angular)",
     "company": "Isio",
     "location": "Manchester, England, United Kingdom",
@@ -484,7 +462,7 @@
     "description": "Role via DevScanner. Location: Manchester, England, United Kingdom"
   },
   {
-    "id": "djs-juniorfrontendd-20",
+    "id": "djs-juniorfrontendd-21",
     "title": "Junior Frontend Developer (Remote)",
     "company": "AI Jobs",
     "location": "United Kingdom",
@@ -495,7 +473,7 @@
     "description": "Role via DevScanner. Location: United Kingdom"
   },
   {
-    "id": "djs-juniorfrontendd-21",
+    "id": "djs-juniorfrontendd-22",
     "title": "Junior Frontend Developer (Remote)",
     "company": "AI Jobs",
     "location": "Ireland",
@@ -506,7 +484,7 @@
     "description": "Role via DevScanner. Location: Ireland"
   },
   {
-    "id": "djs-juniorgraphicde-22",
+    "id": "djs-juniorgraphicde-23",
     "title": "Junior Graphic Designer",
     "company": "Work Force Nexus",
     "location": "Remote, ",
@@ -517,7 +495,7 @@
     "description": "Role via DevScanner. Location: Remote, "
   },
   {
-    "id": "djs-productdesigner-23",
+    "id": "djs-productdesigner-24",
     "title": "Product Designer Junior H/F (Alternance)",
     "company": "WedR",
     "location": "Paris, Île-de-France, France",
@@ -528,7 +506,7 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-juniorgraphicde-24",
+    "id": "djs-juniorgraphicde-25",
     "title": "Junior Graphic Designer",
     "company": "Twine",
     "location": "",
@@ -539,7 +517,7 @@
     "description": "Role via DevScanner. Location: "
   },
   {
-    "id": "djs-juniorproductla-25",
+    "id": "djs-juniorproductla-26",
     "title": "JUNIOR PRODUCT LAYOUT DESIGNER (JUNIOR GRAPHIC DESIGNER)",
     "company": "Mail Shark",
     "location": "Reading, PA",
@@ -550,7 +528,7 @@
     "description": "Role via DevScanner. Location: Reading, PA"
   },
   {
-    "id": "djs-juniorproductde-26",
+    "id": "djs-juniorproductde-27",
     "title": "Junior Product Designer - Audiobooks",
     "company": "Spotify",
     "location": "London, England, United Kingdom",
@@ -561,7 +539,18 @@
     "description": "Role via DevScanner. Location: London, England, United Kingdom"
   },
   {
-    "id": "djs-designerdiacces-27",
+    "id": "djs-juniorproductio-28",
+    "title": "Junior Production Designer",
+    "company": "Alpinestars",
+    "location": "Torrance, CA",
+    "url": "https://www.linkedin.com/jobs/view/junior-production-designer-at-alpinestars-4502042595?position=10\\u0026pageNum=11\\u0026refId=qvO5Q0RiVj4CrrX17QVYQQ%3D%3D\\u0026trackingId=y5MwItnfAzg26%2B7lCvBVEw%3D%3D",
+    "source": "💻 DevScanner",
+    "date": "18/12/2026",
+    "is_junior": true,
+    "description": "Role via DevScanner. Location: Torrance, CA"
+  },
+  {
+    "id": "djs-designerdiacces-29",
     "title": "Designer di accessori - Junior Accessories Product Developer",
     "company": "Eurointerim S.p.A.",
     "location": "Bergamo, Lombardy, Italy",
@@ -572,7 +561,7 @@
     "description": "Role via DevScanner. Location: Bergamo, Lombardy, Italy"
   },
   {
-    "id": "djs-uxuiproductdesi-28",
+    "id": "djs-uxuiproductdesi-30",
     "title": "UX/UI Product Designer – Junior | Pleno | SR",
     "company": "Accenture Brasil",
     "location": "Greater Recife",
@@ -583,7 +572,7 @@
     "description": "Role via DevScanner. Location: Greater Recife"
   },
   {
-    "id": "djs-alternanceprodu-29",
+    "id": "djs-alternanceprodu-31",
     "title": "Alternance – Product web designer junior (H/F)",
     "company": "Galileo Global Education",
     "location": "Paris, Île-de-France, France",
@@ -594,7 +583,7 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-stagejunioruxde-30",
+    "id": "djs-stagejunioruxde-32",
     "title": "Stage - Junior UX Designer & Product owner (H/F)",
     "company": "Citalid",
     "location": "Paris, Île-de-France, France",
@@ -605,7 +594,7 @@
     "description": "Role via DevScanner. Location: Paris, Île-de-France, France"
   },
   {
-    "id": "djs-cdijuniorproduc-31",
+    "id": "djs-cdijuniorproduc-33",
     "title": "CDI - Junior Product Designer, Footwear Performance - W/M",
     "company": "Salomon",
     "location": "Annecy, Auvergne-Rhône-Alpes, France",
@@ -616,7 +605,7 @@
     "description": "Role via DevScanner. Location: Annecy, Auvergne-Rhône-Alpes, France"
   },
   {
-    "id": "djs-uiproductdesign-32",
+    "id": "djs-uiproductdesign-34",
     "title": "UI Product Designer Junior | Fintech",
     "company": "Sabina Divosi  -  Headhunter & Talent Partner",
     "location": "Madrid, Community of Madrid, Spain",
@@ -627,7 +616,7 @@
     "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
   },
   {
-    "id": "djs-juniorproductde-33",
+    "id": "djs-juniorproductde-35",
     "title": "Junior Product Designer - UI/UX",
     "company": "devlab:studio®",
     "location": "Madrid, Community of Madrid, Spain",
@@ -638,7 +627,7 @@
     "description": "Role via DevScanner. Location: Madrid, Community of Madrid, Spain"
   },
   {
-    "id": "djs-juniorproductde-34",
+    "id": "djs-juniorproductde-36",
     "title": "Junior Product Designer",
     "company": "Tacto",
     "location": "Munich, Bavaria, Germany",
@@ -647,17 +636,6 @@
     "date": "18/12/2026",
     "is_junior": true,
     "description": "Role via DevScanner. Location: Munich, Bavaria, Germany"
-  },
-  {
-    "id": "djs-juniorproductde-35",
-    "title": "Junior Product Designer",
-    "company": "Attensi",
-    "location": "Oslo, Oslo, Norway",
-    "url": "https://no.linkedin.com/jobs/view/junior-product-designer-at-attensi-4448277490?position=10\\u0026pageNum=53\\u0026refId=7m%2BNmiauCZVRx2OuUZWK0A%3D%3D\\u0026trackingId=fzvjorBmg54%2Fb37QPoldeA%3D%3D",
-    "source": "💻 DevScanner",
-    "date": "18/12/2026",
-    "is_junior": true,
-    "description": "Role via DevScanner. Location: Oslo, Oslo, Norway"
   },
   {
     "id": "bb-it-1053306549",
