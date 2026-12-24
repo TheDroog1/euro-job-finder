@@ -1,5 +1,16 @@
 [
   {
+    "id": "jtbd-junioruxdesigner",
+    "title": "Junior UX Designer",
+    "company": "Vilgain",
+    "location": "Prague (Czechia)",
+    "url": "https://vilgain.recruitee.com/o/junior-ux-designer",
+    "source": "✨ Jobstobedone",
+    "date": "24/12/2026",
+    "is_junior": true,
+    "description": "$1a"
+  },
+  {
     "id": "jtbd-uxresearcher",
     "title": "UX Researcher",
     "company": "Conflux",
@@ -8,7 +19,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1a"
+    "description": "$1b"
   },
   {
     "id": "jtbd-uxdesignintern",
@@ -19,7 +30,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1b"
+    "description": "$1c"
   },
   {
     "id": "jtbd-uxresearchu0026designintern",
@@ -30,7 +41,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1c"
+    "description": "$1d"
   },
   {
     "id": "jtbd-junioruxuidesigner",
@@ -41,7 +52,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1d"
+    "description": "$1e"
   },
   {
     "id": "jtbd-juniorproductdesigneraiu0026systems",
@@ -52,7 +63,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1e"
+    "description": "$1f"
   },
   {
     "id": "jtbd-uxresearcheri",
@@ -63,7 +74,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$1f"
+    "description": "$20"
   },
   {
     "id": "jtbd-junioruxuidesignerainativeprocess",
@@ -74,7 +85,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$20"
+    "description": "$21"
   },
   {
     "id": "jtbd-interndesignuiuxmwd",
@@ -85,7 +96,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$21"
+    "description": "$22"
   },
   {
     "id": "jtbd-productdesigninternship",
@@ -96,7 +107,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$22"
+    "description": "$23"
   },
   {
     "id": "jtbd-earlycareerproductdesignermobileappconsu",
@@ -107,7 +118,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$23"
+    "description": "$24"
   },
   {
     "id": "jtbd-juniorproductmanagerinternship",
@@ -118,7 +129,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$24"
+    "description": "$25"
   },
   {
     "id": "jtbd-uidesignerintern",
@@ -129,7 +140,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$25"
+    "description": "$26"
   },
   {
     "id": "jtbd-designengineereu",
@@ -140,7 +151,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$26"
+    "description": "$27"
   },
   {
     "id": "jtbd-productdesigneruxuin",
@@ -151,7 +162,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$27"
+    "description": "$28"
   },
   {
     "id": "jtbd-uxresearcher",
@@ -162,7 +173,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$29"
+    "description": "$2a"
   },
   {
     "id": "jtbd-productdesignergraduatedevelopmentprogra",
@@ -173,7 +184,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$2a"
+    "description": "$2b"
   },
   {
     "id": "jtbd-uiuxdesignerproductdesigner",
@@ -184,7 +195,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$2b"
+    "description": "$2c"
   },
   {
     "id": "jtbd-uidesigner",
@@ -195,7 +206,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$2c"
+    "description": "$2d"
   },
   {
     "id": "jtbd-uxdesigner",
@@ -206,7 +217,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$2d"
+    "description": "$2e"
   },
   {
     "id": "jtbd-productdesigninternshipprogram",
@@ -217,7 +228,7 @@
     "source": "✨ Jobstobedone",
     "date": "24/12/2026",
     "is_junior": true,
-    "description": "$2e"
+    "description": "$2f"
   },
   {
     "id": "djs-cheffedeprojetu-0",
