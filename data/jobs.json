@@ -715,6 +715,17 @@
     "description": "Role via DevScanner. Location: Barcelona, Catalonia, Spain"
   },
   {
+    "id": "bb-it-2539255850",
+    "title": "Ux Designer Belka Trento",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/ux-designer-belka-trento--fj-2539255850",
+    "source": "🐝 beBee (IT)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
     "id": "bb-it-2532871771",
     "title": "Product Designer Ux Ui Ai Prototyping Bikeflip Rovereto",
     "company": "beBee Network",
@@ -803,6 +814,17 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
+    "id": "bb-it-2539346268",
+    "title": "Product Designer Shopfully Rome",
+    "company": "beBee Network",
+    "location": "IT",
+    "url": "https://bebee.com/it/job/product-designer-shopfully-rome--fj-2539346268",
+    "source": "🐝 beBee (IT)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
+  },
+  {
     "id": "bb-it-1086476520",
     "title": "Product Designer Shopfully",
     "company": "beBee Network",
@@ -825,14 +847,14 @@
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
-    "id": "bb-it-2529137722",
-    "title": "Stage Curriculare Junior Product Designer Sky Milan",
+    "id": "bb-it-2539256922",
+    "title": "Frontend Developer Angular Typescript Admiral Bet Rome",
     "company": "beBee Network",
     "location": "IT",
-    "url": "https://bebee.com/it/job/stage-curriculare-junior-product-designer-sky-milan--fj-2529137722",
+    "url": "https://bebee.com/it/job/frontend-developer-angular-typescript-admiral-bet-rome--fj-2539256922",
     "source": "🐝 beBee (IT)",
     "date": "28/12/2026",
-    "is_junior": true,
+    "is_junior": false,
     "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
   },
   {
@@ -874,17 +896,6 @@
     "company": "beBee Network",
     "location": "IT",
     "url": "https://bebee.com/it/job/frontend-staff-engineer-jobgether--t7xk-1076982722",
-    "source": "🐝 beBee (IT)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IT. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-it-2529140186",
-    "title": "Frontend Engineer Humanstech",
-    "company": "beBee Network",
-    "location": "IT",
-    "url": "https://bebee.com/it/job/frontend-engineer-humanstech--fj-2529140186",
     "source": "🐝 beBee (IT)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -990,6 +1001,28 @@
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
+    "id": "bb-es-2539279876",
+    "title": "Product Designer Ux Jungle Design Industries Espana",
+    "company": "beBee Network",
+    "location": "ES",
+    "url": "https://bebee.com/es/job/product-designer-ux-jungle-design-industries-espana--fj-2539279876",
+    "source": "🐝 beBee (ES)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-es-2539377765",
+    "title": "Ux Designer Especialista En Usabilidad Global Datum Bpo Barakaldo",
+    "company": "beBee Network",
+    "location": "ES",
+    "url": "https://bebee.com/es/job/ux-designer-especialista-en-usabilidad-global-datum-bpo-barakaldo--fj-2539377765",
+    "source": "🐝 beBee (ES)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
+  },
+  {
     "id": "bb-es-drid-28001",
     "title": "Product Designer Jobijoba Madrid",
     "company": "beBee Network",
@@ -1056,11 +1089,11 @@
     "description": "Annuncio rintracciato su beBee ES. Clicca per i dettagli."
   },
   {
-    "id": "bb-es-1078144284",
-    "title": "Frontend Developer Intek Medical Technology Slu Barcelona",
+    "id": "bb-es-2539378044",
+    "title": "Maquetador Frontend Global Datum Barakaldo",
     "company": "beBee Network",
     "location": "ES",
-    "url": "https://bebee.com/es/job/frontend-developer-intek-medical-technology-slu-barcelona--t7xk-1078144284",
+    "url": "https://bebee.com/es/job/maquetador-frontend-global-datum-barakaldo--fj-2539378044",
     "source": "🐝 beBee (ES)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1122,22 +1155,33 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-1083926370",
-    "title": "Ux Designer Talemexa",
+    "id": "bb-de-2538659787",
+    "title": "Ui Designer Taskverse",
     "company": "beBee Network",
     "location": "DE",
-    "url": "https://bebee.com/de/job/ux-designer-talemexa--t7xk-1083926370",
+    "url": "https://bebee.com/de/job/ui-designer-taskverse--fj-2538659787",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-2538659787",
+    "id": "bb-de-2539348934",
     "title": "Ui Designer Taskverse",
     "company": "beBee Network",
     "location": "DE",
-    "url": "https://bebee.com/de/job/ui-designer-taskverse--fj-2538659787",
+    "url": "https://bebee.com/de/job/ui-designer-taskverse--fj-2539348934",
+    "source": "🐝 beBee (DE)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-de-1083926370",
+    "title": "Ux Designer Talemexa",
+    "company": "beBee Network",
+    "location": "DE",
+    "url": "https://bebee.com/de/job/ux-designer-talemexa--t7xk-1083926370",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1155,17 +1199,6 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-2532798829",
-    "title": "Ux Designer Taskverse",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/ux-designer-taskverse--fj-2532798829",
-    "source": "🐝 beBee (DE)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-de-2534631966",
     "title": "Ui Designer Taskverse",
     "company": "beBee Network",
@@ -1177,33 +1210,22 @@
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-2531871799",
-    "title": "Product Designer Matterhorn Early Access Prod Fran Berlin",
+    "id": "bb-de-2532798829",
+    "title": "Ux Designer Taskverse",
     "company": "beBee Network",
     "location": "DE",
-    "url": "https://bebee.com/de/job/product-designer-matterhorn-early-access-prod-fran-berlin--fj-2531871799",
+    "url": "https://bebee.com/de/job/ux-designer-taskverse--fj-2532798829",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
   },
   {
-    "id": "bb-de-2531871790",
-    "title": "Product Designer Matterhorn Early Access Prod Fran Ludwigshafen Am Rhein",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/product-designer-matterhorn-early-access-prod-fran-ludwigshafen-am-rhein--fj-2531871790",
-    "source": "🐝 beBee (DE)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-2537783997",
+    "id": "bb-de-2539350026",
     "title": "Frontend Developer Taskverse",
     "company": "beBee Network",
     "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2537783997",
+    "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2539350026",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1215,6 +1237,17 @@
     "company": "beBee Network",
     "location": "DE",
     "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2538659770",
+    "source": "🐝 beBee (DE)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-de-2537783997",
+    "title": "Frontend Developer Taskverse",
+    "company": "beBee Network",
+    "location": "DE",
+    "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2537783997",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1248,17 +1281,6 @@
     "company": "beBee Network",
     "location": "DE",
     "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2535853895",
-    "source": "🐝 beBee (DE)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee DE. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-de-2534631799",
-    "title": "Frontend Developer Taskverse",
-    "company": "beBee Network",
-    "location": "DE",
-    "url": "https://bebee.com/de/job/frontend-developer-taskverse--fj-2534631799",
     "source": "🐝 beBee (DE)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1364,17 +1386,6 @@
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
-    "id": "bb-fr-2529430002",
-    "title": "Alternant Ux Designer Fichorga Noyelles Les Seclin",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/alternant-ux-designer-fichorga-noyelles-les-seclin--fj-2529430002",
-    "source": "🐝 beBee (FR)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
     "id": "bb-fr-1084385481",
     "title": "Designer Ux Et Web Datavizx Teletravail",
     "company": "beBee Network",
@@ -1383,17 +1394,6 @@
     "source": "🐝 beBee (FR)",
     "date": "28/12/2026",
     "is_junior": false,
-    "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
-  },
-  {
-    "id": "bb-fr-2534668294",
-    "title": "Product Designer Junior Famileo Saint Malo",
-    "company": "beBee Network",
-    "location": "FR",
-    "url": "https://bebee.com/fr/job/product-designer-junior-famileo-saint-malo--fj-2534668294",
-    "source": "🐝 beBee (FR)",
-    "date": "28/12/2026",
-    "is_junior": true,
     "description": "Annuncio rintracciato su beBee FR. Clicca per i dettagli."
   },
   {
@@ -1474,17 +1474,6 @@
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-2534689802",
-    "title": "Ux Designer Dhl Ecommerce Nederland Utrecht",
-    "company": "beBee Network",
-    "location": "NL",
-    "url": "https://bebee.com/nl/job/ux-designer-dhl-ecommerce-nederland-utrecht--fj-2534689802",
-    "source": "🐝 beBee (NL)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
-  },
-  {
     "id": "bb-nl-1081466008",
     "title": "Product Designer Shipitsmarter Hilversum",
     "company": "beBee Network",
@@ -1518,22 +1507,22 @@
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-2530574256",
-    "title": "Product Designer Jobgether",
+    "id": "bb-nl-1080150518",
+    "title": "Product Designer Advertiser Ease Bol Utrecht Utrecht",
     "company": "beBee Network",
     "location": "NL",
-    "url": "https://bebee.com/nl/job/product-designer-jobgether--fj-2530574256",
+    "url": "https://bebee.com/nl/job/product-designer-advertiser-ease-bol-utrecht-utrecht--t7xk-1080150518",
     "source": "🐝 beBee (NL)",
     "date": "28/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-1080150518",
-    "title": "Product Designer Advertiser Ease Bol Utrecht Utrecht",
+    "id": "bb-nl-2530574256",
+    "title": "Product Designer Jobgether",
     "company": "beBee Network",
     "location": "NL",
-    "url": "https://bebee.com/nl/job/product-designer-advertiser-ease-bol-utrecht-utrecht--t7xk-1080150518",
+    "url": "https://bebee.com/nl/job/product-designer-jobgether--fj-2530574256",
     "source": "🐝 beBee (NL)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1562,22 +1551,22 @@
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-2533014222",
-    "title": "Frontend Developer Robin Radar Systems Delft",
+    "id": "bb-nl-2537127663",
+    "title": "Frontend Software Engineer Remote Yo It Consulting",
     "company": "beBee Network",
     "location": "NL",
-    "url": "https://bebee.com/nl/job/frontend-developer-robin-radar-systems-delft--fj-2533014222",
+    "url": "https://bebee.com/nl/job/frontend-software-engineer-remote-yo-it-consulting--fj-2537127663",
     "source": "🐝 beBee (NL)",
     "date": "28/12/2026",
     "is_junior": false,
     "description": "Annuncio rintracciato su beBee NL. Clicca per i dettagli."
   },
   {
-    "id": "bb-nl-2537127663",
-    "title": "Frontend Software Engineer Remote Yo It Consulting",
+    "id": "bb-nl-2533014222",
+    "title": "Frontend Developer Robin Radar Systems Delft",
     "company": "beBee Network",
     "location": "NL",
-    "url": "https://bebee.com/nl/job/frontend-software-engineer-remote-yo-it-consulting--fj-2537127663",
+    "url": "https://bebee.com/nl/job/frontend-developer-robin-radar-systems-delft--fj-2533014222",
     "source": "🐝 beBee (NL)",
     "date": "28/12/2026",
     "is_junior": false,
@@ -1694,6 +1683,28 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
+    "id": "bb-ie-1728257450",
+    "title": "Brand Campaign Web Designer Frontend Ux Back4Good Ireland",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/brand-campaign-web-designer-frontend-ux-back4good-ireland--jooble-7852815681728257450",
+    "source": "🐝 beBee (IE)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-ie-4926767663",
+    "title": "Ux Service Designer Xwerx Ireland",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/ux-service-designer-xwerx-ireland--jooble-5266857664926767663",
+    "source": "🐝 beBee (IE)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
     "id": "bb-ie-1081468442",
     "title": "Staff Product Designer Ai Products Payward",
     "company": "beBee Network",
@@ -1760,17 +1771,6 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
-    "id": "bb-ie-1335978203",
-    "title": "Frontend Developer Kitman Labs Dublin",
-    "company": "beBee Network",
-    "location": "IE",
-    "url": "https://bebee.com/ie/job/frontend-developer-kitman-labs-dublin--jooble-3259748451335978203",
-    "source": "🐝 beBee (IE)",
-    "date": "28/12/2026",
-    "is_junior": false,
-    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
-  },
-  {
     "id": "bb-ie-a-72138217",
     "title": "Frontend Software Engineer Reperio Human Capital Ltd Dublin",
     "company": "beBee Network",
@@ -1782,14 +1782,25 @@
     "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   },
   {
-    "id": "uiux-1772626-brand-d",
-    "title": "Brand Designer",
-    "company": "UIUX Board 🎨",
-    "location": "Remote / EU",
-    "url": "https://uiuxjobsboard.com/job/1772626-brand-designer-new-york-united-states",
-    "source": "🎨 UIUX Jobs",
+    "id": "bb-ie-1335978203",
+    "title": "Frontend Developer Kitman Labs Dublin",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/frontend-developer-kitman-labs-dublin--jooble-3259748451335978203",
+    "source": "🐝 beBee (IE)",
     "date": "28/12/2026",
-    "is_junior": true,
-    "description": "Postazione specializzata per Design. Titolo: Brand Designer"
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
+  },
+  {
+    "id": "bb-ie-8338501689",
+    "title": "Frontend Engineer Remote Runmarketing Dublin",
+    "company": "beBee Network",
+    "location": "IE",
+    "url": "https://bebee.com/ie/job/frontend-engineer-remote-runmarketing-dublin--jooble--6754048318338501689",
+    "source": "🐝 beBee (IE)",
+    "date": "28/12/2026",
+    "is_junior": false,
+    "description": "Annuncio rintracciato su beBee IE. Clicca per i dettagli."
   }
 ]
